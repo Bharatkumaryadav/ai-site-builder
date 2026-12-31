@@ -40,33 +40,15 @@ git clone https://github.com/YOUR-USERNAME/site-builder.git
 cd site-builder
 ```
 
-### 2. Add environment variables
 
-Create `server/.env`:
 
-```env
-NODE_ENV=development
-TRUSTED_ORIGINS=http://localhost:5173
 
-DATABASE_URL=your_postgresql_url
-
-BETTER_AUTH_SECRET=your_long_random_secret
-BETTER_AUTH_URL=http://localhost:3000
-
-AI_API_KEY=your_openrouter_api_key
-
-STRIPE_SECRET_KEY=your_stripe_secret_key
-STRIPE_WEBHOOK_SECRET=your_stripe_webhook_secret
 
 # Optional: up to 3 OpenRouter models, separated by commas
 # AI_MODELS=model-one,model-two
 ```
 
-Create `client/.env`:
 
-```env
-VITE_BASEURL=http://localhost:3000
-```
 
 ### 3. Start the server
 
